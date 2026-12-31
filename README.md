@@ -72,6 +72,6 @@ The bark color maps are from the owner’s material library. Each is documented 
 | 49 Black locust · Late autumn | [bark_brown_01](https://github.com/mohdsohailbaig786-lab/nocredit-game-assets/tree/main/textures/polyhaven/bark_brown_01) | [Poly Haven](https://polyhaven.com/a/bark_brown_01) · [CC0 inventory](https://github.com/mohdsohailbaig786-lab/nocredit-game-assets/blob/main/ASSETS.md) |
 | 50 European beech · Late autumn | [tree_bark_03](https://github.com/mohdsohailbaig786-lab/nocredit-game-assets-2/tree/main/textures/polyhaven/tree_bark_03) | [Poly Haven](https://polyhaven.com/a/tree_bark_03) · [CC0 inventory](https://github.com/mohdsohailbaig786-lab/nocredit-game-assets-2/blob/main/ASSETS.md) |
 
-## Boba Texture Demo
+## Sohail Texture Demo
 
 An additional procedural tree with code-generated trunk, branches and foliage. Its Chestnut Bark color map is the original 1024 × 1024 [chestnut-bark.png](https://github.com/mohdsohailbaig786-lab/avtaar-textures/blob/main/textures/chestnut-bark.png) from [AVTAAR Textures](https://github.com/mohdsohailbaig786-lab/avtaar-textures). It is loaded only when this demo is selected. The texture is separate from the CC0 sources above; the AVTAAR Textures repository does not declare a reuse license.
